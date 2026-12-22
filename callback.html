@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Returning to Scriptable</title>
+<p><a id="back">Open Scriptable</a></p>
+<script>
+  // Forwards the one-time code to your script. Nothing is stored or sent elsewhere.
+  const target = "scriptable:///run/NordeaBudget" + location.search.replace("?", "?from=bank&");
+  document.getElementById("back").href = target;
+  location.replace(target);
+</script>
